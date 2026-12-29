@@ -136,17 +136,17 @@
 ]
 },
 "erisim": {
-"memurlar.net": "2026-12-29",
-"Resmî Gazete": "2026-12-29",
-"ilan.gov.tr": "2026-12-29",
+"memurlar.net": "2026-12-30",
+"Resmî Gazete": "2026-12-30",
+"ilan.gov.tr": "2026-12-30",
 "ÖSYM": "2026-12-29",
-"İŞKUR": "2026-12-29",
-"Adalet Bakanlığı PGM": "2026-12-29",
-"Ceza ve Tevkifevleri": "2026-12-29",
-"Sağlık Bakanlığı YHGM": "2026-12-29",
-"Strateji ve Bütçe Başkanlığı": "2026-12-29",
-"Çukurova Üniversitesi": "2026-12-29",
-"Adana Büyükşehir Belediyesi": "2026-12-29"
+"İŞKUR": "2026-12-30",
+"Adalet Bakanlığı PGM": "2026-12-30",
+"Ceza ve Tevkifevleri": "2026-12-30",
+"Sağlık Bakanlığı YHGM": "2026-12-30",
+"Strateji ve Bütçe Başkanlığı": "2026-12-30",
+"Çukurova Üniversitesi": "2026-12-30",
+"Adana Büyükşehir Belediyesi": "2026-12-30"
 },
 "h": {
 "tob24": {
@@ -343,7 +343,7 @@
 "2027-01-25",
 "2027-01-29"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87200": {
 "p": "21eb598bc372",
@@ -365,7 +365,7 @@
 "2027-01-26",
 "2027-02-04"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87194": {
 "p": "89b5673c220f",
@@ -387,7 +387,7 @@
 "2027-01-18",
 "2027-01-24"
 ],
-"k": "2026-12-27T17:53+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87175": {
 "p": "a2bcf1eafcba",
@@ -407,7 +407,7 @@
 "2027-01-20",
 "2027-02-01"
 ],
-"k": "2026-12-28T11:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87173": {
 "p": "bfad164af2f2",
@@ -418,7 +418,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-28T14:47+03:00"
+"k": "2026-12-30T00:59+03:00"
 },
 "m87169": {
 "p": "447f6d22d47b",
@@ -429,14 +429,14 @@
 "2027-01-11",
 "2027-01-15"
 ],
-"k": "2026-12-28T14:47+03:00"
+"k": "2026-12-30T00:59+03:00"
 },
 "m87159": {
 "p": "31eb21e5b3a2",
 "ds": [
 "2019-05-29"
 ],
-"k": "2026-12-28T17:56+03:00"
+"k": "2026-12-30T00:59+03:00"
 },
 "m87143": {
 "p": "cb270b955413",
@@ -461,15 +461,6 @@
 ],
 "k": "2026-12-29T18:49+03:00"
 },
-"m87111": {
-"p": "ed44657027b1",
-"ds": [
-"2008-12-31",
-"2026-11-30",
-"2026-12-14"
-],
-"k": "2026-12-14"
-},
 "hmb10": {
 "p": "2b63d8cfa473",
 "ds": [
@@ -490,15 +481,6 @@
 "2027-01-14"
 ],
 "k": "2026-12-23T05:53+03:00"
-},
-"m87098": {
-"p": "d518c6d18405",
-"ds": [
-"1978-06-06",
-"2026-11-27",
-"2026-12-14"
-],
-"k": "2026-12-14"
 },
 "m87086": {
 "p": "443de368a7a2",
@@ -557,7 +539,7 @@
 "2027-03-17",
 "2027-03-23"
 ],
-"k": "2026-12-27T17:53+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87239": {
 "p": "7dde4a7c9949",
@@ -603,7 +585,7 @@
 "2027-01-25",
 "2027-01-28"
 ],
-"k": "2026-12-29T18:48+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87278": {
 "p": "bfad164af2f2",
@@ -614,7 +596,7 @@
 "2027-02-08",
 "2027-02-22"
 ],
-"k": "2026-12-29T18:48+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87277": {
 "p": "578927ea82d6",
@@ -653,7 +635,7 @@
 "2027-01-20",
 "2027-01-29"
 ],
-"k": "2026-12-27T23:53+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87271": {
 "p": "03fb9e0c64e9",
@@ -664,7 +646,7 @@
 "2027-04-03",
 "2027-04-04"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87270": {
 "p": "002396617437",
@@ -689,7 +671,7 @@
 "2027-04-07",
 "2027-04-08"
 ],
-"k": "2026-12-29T18:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87286": {
 "p": "e5646077cdeb",
@@ -753,7 +735,7 @@
 "2026-12-23",
 "2027-01-06"
 ],
-"k": "2026-12-27T14:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87351": {
 "p": "a06bcb0fc56b",
@@ -764,7 +746,7 @@
 "2027-02-22",
 "2027-02-26"
 ],
-"k": "2026-12-27T20:54+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87350": {
 "p": "b2db698a14a6",
@@ -775,7 +757,7 @@
 "2027-02-04",
 "2027-02-09"
 ],
-"k": "2026-12-27T20:54+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87349": {
 "p": "8a79f3fbb152",
@@ -786,7 +768,7 @@
 "2027-02-15",
 "2027-02-25"
 ],
-"k": "2026-12-27T20:54+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87353": {
 "p": "827a238b3a13",
@@ -797,7 +779,7 @@
 "2027-02-10",
 "2027-02-16"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87352": {
 "p": "5283c19b31d1",
@@ -808,7 +790,7 @@
 "2027-03-01",
 "2027-03-03"
 ],
-"k": "2026-12-28T11:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87354": {
 "p": "650049558fdc",
@@ -819,7 +801,7 @@
 "2027-02-16",
 "2027-02-23"
 ],
-"k": "2026-12-28T14:47+03:00"
+"k": "2026-12-30T00:59+03:00"
 },
 "m87359": {
 "p": "253a75c32dc4",
@@ -828,7 +810,7 @@
 "2026-12-24",
 "2027-01-07"
 ],
-"k": "2026-12-28T17:56+03:00"
+"k": "2026-12-30T00:59+03:00"
 },
 "m87357": {
 "p": "4b6f573b5ac9",
@@ -940,7 +922,7 @@
 "2027-02-15",
 "2027-02-25"
 ],
-"k": "2026-12-28T11:49+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87396": {
 "p": "eca9f6564fab",
@@ -948,7 +930,7 @@
 "1978-06-06",
 "2022-07-07"
 ],
-"k": "2026-12-28T05:51+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87391": {
 "p": "609ab4503df8",
@@ -957,7 +939,7 @@
 "2026-12-28",
 "2027-01-11"
 ],
-"k": "2026-12-28T05:51+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87388": {
 "p": "b94060325a1d",
@@ -968,14 +950,56 @@
 "2027-02-05",
 "2027-02-14"
 ],
-"k": "2026-12-28T05:51+03:00"
+"k": "2026-12-30T00:58+03:00"
 },
 "m87387": {
 "p": "d26aee79dbd3",
 "ds": [
 "1978-06-06"
 ],
-"k": "2026-12-28T08:48+03:00"
+"k": "2026-12-30T00:58+03:00"
+},
+"m87415": {
+"p": "0cf002ce7a05",
+"ds": [
+"1983-10-13",
+"2027-02-08",
+"2027-02-10",
+"2027-02-18",
+"2027-02-25"
+],
+"k": "2026-12-30T00:58+03:00"
+},
+"m87404": {
+"p": "faef4ddb87d8",
+"ds": [
+"1978-06-06",
+"2026-12-29",
+"2027-01-12"
+],
+"k": "2026-12-30T00:58+03:00"
+},
+"m87400": {
+"p": "56a4ccefcb77",
+"ds": [
+"1992-01-01",
+"2026-07-01",
+"2027-01-11",
+"2027-01-22",
+"2027-03-20"
+],
+"k": "2026-12-30T00:58+03:00"
+},
+"m87399": {
+"p": "5ffeb773089e",
+"ds": [
+"1992-01-01",
+"2019-11-07",
+"2026-12-31",
+"2027-01-01",
+"2027-01-31"
+],
+"k": "2026-12-30T00:58+03:00"
 }
 },
 "oto": {
@@ -1645,101 +1669,6 @@
 "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
 "oto": true,
 "ver": 5
-},
-"m87111": {
-"id": "m87111",
-"kurum": "Türk-Alman Üniversitesi",
-"unvan": "Sözleşmeli Personel",
-"kisi": 5,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Lisans",
-"pt": [
-"P3"
-],
-"min": null
-}
-],
-"puan": "Puan türü: P3; taban puan ilan metninde.",
-"bas": "2026-11-30",
-"bit": "2026-12-14",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Yazılı + sözlü",
-"sartlar": [
-"b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara…",
-"c) (b) bendinde belirtilenler dışında kalan dört yıllık eğitim veren fakültelerin mühendislik bölümlerinden, fen-edebiyat, eğitim ve eğitim bilimleri fakültelerinin, bilgisayar ve teknoloji üzerine eğitim veren…"
-],
-"pl": "kk",
-"sv": "Yazılı + sözlü",
-"kosul": {
-"bolum": [
-"Bilgisayar Mühendisliği",
-"Yazılım Mühendisliği",
-"Elektrik-Elektronik Mühendisliği",
-"Endüstri Mühendisliği",
-"Matematik",
-"İstatistik",
-"Fizik"
-],
-"bolumKismi": true,
-"kanit": {
-"bolum": "b) Fakültelerin dört yıllık bilgisayar mühendisliği, yazılım mühendisliği, elektrik mühendisliği, elektronik mühendisliği, elektrik ve elektronik mühendisliği ve endüstri mühendisliği bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulunca kabul edilmiş yurt dışındaki yükseköğretim…"
-}
-},
-"kaynak": "https://ilan.memurlar.net/ilan/87111/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 4,
-"ocr": true
-},
-"m87098": {
-"id": "m87098",
-"kurum": "Avrupa Birliği Başkanlığı",
-"unvan": "Sözleşmeli personel",
-"kisi": 5,
-"tur": "Sözleşmeli (4/B)",
-"req": [
-{
-"o": "Önlisans",
-"pt": [
-"P93"
-],
-"min": 70
-},
-{
-"o": "Lise",
-"pt": [
-"P94"
-],
-"min": 70
-}
-],
-"puan": "Puan türü: P93, P94; en az 70 puan.",
-"bas": "2026-11-27",
-"bit": "2026-12-14",
-"yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-"basvuru": "https://kariyerkapisi.gov.tr/isealim",
-"sinav": "Sınavsız",
-"sartlar": [
-"Güvenlik Soruşturması ve Arşiv Araştırması olumlu sonuçlanmak (Sözleşme öncesi araştırılıp değerlendirilecektir)."
-],
-"pl": "kk",
-"sv": "Sınavsız",
-"kosul": {
-"ehliyet": "B",
-"kanit": {
-"ehliyet": "Enaz B sınıfı sürücü belgesine son başvuru ği 4/(B SÖZLEŞMELİ KPSS PUAN ANKARA 5 ORTAÖĞRETİM P94 tarihi itibarıyla 3 yıldır sahip olmak."
-}
-},
-"kaynak": "https://ilan.memurlar.net/ilan/87098/",
-"kAd": "memurlar.net",
-"not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-"oto": true,
-"ver": 4,
-"ocr": true
 },
 "m87086": {
 "id": "m87086",
@@ -13598,7 +13527,7 @@
 }
 },
 "sonYeni": "2026-12-29",
-"geriDoldurma": "2026-12-29",
+"geriDoldurma": "2026-12-30",
 "tam": {
 "tob24": {
 "v": 5,
@@ -14639,20 +14568,20 @@
 }
 }
 },
-"sonRG": "2026-12-29T18:50+03:00",
+"sonRG": "2026-12-30T01:01+03:00",
 "ilgIlk": "2026-12-20",
 "ilgVer": 2,
-"memSonraki": 1798570188,
+"memSonraki": 1798592352,
 "memSonBasari": {
-"zaman": "2026-12-29T18:49+03:00",
+"zaman": "2026-12-30T00:59+03:00",
 "ortam": "GitHub Actions",
 "baglanti": 50,
-"alinan": 4
+"alinan": 0
 },
 "portallar": {
 "ÖSYM": {
 "adet": 0,
-"deneme": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
 "basari": "2026-12-29T10:12+03:00",
 "ok": false,
 "hata": "Tercih tarihleri belirsiz"
@@ -14665,7 +14594,7 @@
 },
 "Ankara": {
 "kod": "ankara",
-"adet": 12
+"adet": 11
 },
 "Antalya": {
 "kod": "antalya",
@@ -14712,12 +14641,12 @@
 "adet": 1
 }
 },
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Kariyer Kapısı": {
-"deneme": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
 "ok": false,
 "hata": "ConnectTimeout"
 },
@@ -14737,8 +14666,8 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Ceza ve Tevkifevleri": {
@@ -14751,12 +14680,18 @@
 }
 ],
 "incelenen": 6,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Sağlık Bakanlığı YHGM": {
 "duyurular": [
+{
+"baslik": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+"url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
+"tarih": null,
+"tur": "Alım"
+},
 {
 "baslik": "Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 8.939 Sürekli İşçi Alım İlanı",
 "url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
@@ -14777,8 +14712,8 @@
 }
 ],
 "incelenen": 15,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Strateji ve Bütçe Başkanlığı": {
@@ -14803,24 +14738,23 @@
 }
 ],
 "incelenen": 10,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Çukurova Üniversitesi": {
 "duyurular": [],
 "incelenen": 15,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T18:50+03:00",
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
 "ok": true
 },
 "Adana Büyükşehir Belediyesi": {
 "duyurular": [],
 "incelenen": 5,
-"deneme": "2026-12-29T18:50+03:00",
-"basari": "2026-12-29T10:12+03:00",
-"ok": false,
-"hata": "ReadTimeout"
+"deneme": "2026-12-30T01:01+03:00",
+"basari": "2026-12-30T01:01+03:00",
+"ok": true
 }
 }
 }

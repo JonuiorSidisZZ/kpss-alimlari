@@ -1,10 +1,10 @@
 {
- "guncelleme": "2026-12-29 18:51",
+ "guncelleme": "2026-12-30 01:02",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-29 18:48",
+  "tarih": "2026-12-30 00:57",
   "ulasildi": true,
-  "yeni": 5,
+  "yeni": 0,
   "kaynaklar": {
    "memurlar.net": true,
    "ilan.gov.tr": true,
@@ -17,26 +17,22 @@
    "Sağlık Bakanlığı YHGM": true,
    "Strateji ve Bütçe Başkanlığı": true,
    "Çukurova Üniversitesi": true,
-   "Adana Büyükşehir Belediyesi": false
+   "Adana Büyükşehir Belediyesi": true
   },
   "baglanti": 50,
-  "yeniIdler": [
-   "m87400",
-   "m87415"
-  ],
   "kontrol": 30,
   "degisen": 0,
-  "tamOkunan": 4,
+  "tamOkunan": 3,
   "memSonBasari": {
-   "zaman": "2026-12-29T18:49+03:00",
+   "zaman": "2026-12-30T00:59+03:00",
    "ortam": "GitHub Actions",
    "baglanti": 50,
-   "alinan": 4
+   "alinan": 0
   },
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
     "basari": "2026-12-29T10:12+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -49,7 +45,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 12
+      "adet": 11
      },
      "Antalya": {
       "kod": "antalya",
@@ -96,12 +92,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -121,8 +117,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -135,12 +131,18 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
     "duyurular": [
+     {
+      "baslik": "Merkez ve Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 29.061 Sözleşmeli Personel Alım İlanı",
+      "url": "https://yhgm.saglik.gov.tr/TR-129546/merkez-ve-tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-29061-sozlesmeli-personel-alim-ilani.html",
+      "tarih": null,
+      "tur": "Alım"
+     },
      {
       "baslik": "Taşra Teşkilatı Hizmet Birimlerinde İstihdam Edilmek Üzere 8.939 Sürekli İşçi Alım İlanı",
       "url": "https://yhgm.saglik.gov.tr/TR-129336/tasra-teskilati-hizmet-birimlerinde-istihdam-edilmek-uzere-8939-surekli-isci-alim-ilani.html",
@@ -161,8 +163,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -187,24 +189,23 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T18:50+03:00",
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-29T18:50+03:00",
-    "basari": "2026-12-29T10:12+03:00",
-    "ok": false,
-    "hata": "ReadTimeout"
+    "deneme": "2026-12-30T01:01+03:00",
+    "basari": "2026-12-30T01:01+03:00",
+    "ok": true
    }
   },
   "panolar": {
@@ -216,27 +217,27 @@
    "Adana Büyükşehir Belediyesi": "https://www.adana.bel.tr/tr/duyuru"
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-29",
-   "Resmî Gazete": "2026-12-29",
-   "ilan.gov.tr": "2026-12-29",
+   "memurlar.net": "2026-12-30",
+   "Resmî Gazete": "2026-12-30",
+   "ilan.gov.tr": "2026-12-30",
    "ÖSYM": "2026-12-29",
-   "İŞKUR": "2026-12-29",
-   "Adalet Bakanlığı PGM": "2026-12-29",
-   "Ceza ve Tevkifevleri": "2026-12-29",
-   "Sağlık Bakanlığı YHGM": "2026-12-29",
-   "Strateji ve Bütçe Başkanlığı": "2026-12-29",
-   "Çukurova Üniversitesi": "2026-12-29",
-   "Adana Büyükşehir Belediyesi": "2026-12-29"
+   "İŞKUR": "2026-12-30",
+   "Adalet Bakanlığı PGM": "2026-12-30",
+   "Ceza ve Tevkifevleri": "2026-12-30",
+   "Sağlık Bakanlığı YHGM": "2026-12-30",
+   "Strateji ve Bütçe Başkanlığı": "2026-12-30",
+   "Çukurova Üniversitesi": "2026-12-30",
+   "Adana Büyükşehir Belediyesi": "2026-12-30"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-29T18:49+03:00",
-   "ilan.gov.tr": "2026-12-29T18:49+03:00",
-   "Resmî Gazete": "2026-12-29T18:50+03:00"
+   "memurlar.net": "2026-12-30T00:59+03:00",
+   "ilan.gov.tr": "2026-12-30T00:59+03:00",
+   "Resmî Gazete": "2026-12-30T01:01+03:00"
   },
-  "ocrSayfa": 2,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-29",
-  "hata": 6
+  "hata": 3
  },
  "bolumler": [
   {
