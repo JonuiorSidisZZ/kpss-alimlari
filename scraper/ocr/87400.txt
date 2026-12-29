@@ -1,0 +1,24 @@
+Tablo: Sınav başvuru şartları ve alanlar itibarıyla kontenjan dağılımı
+
+Alan m
+Kod Alan Öğrenim (Fakülte/Bölüm)* Adet KPSS Puan Türü
+0!
+KPSSPI7 | KPSS P28
+En az dört yıllık lisans eğitimi veren siyasal KPSSP18 | KPssPp37
+ALAN-I | GENEL bilgiler, iktisat, işletme, iktisadi ve idari 36 KPSS P22 KPSS P33
+bilimler fakültelerinin birinden mezun
+olmek KPSSP23 | KPSSP47
+KPSS P27 KPSS P48
+En az dört yıllık lisans eğitimi veren
+ALAN- | HUKUK yükseköğretim ( kurumlarının (OHukuk| 16 KPSS PA
+bölümünden mezun olmak
+a, En az dört yıllık lisans eğitimi veren
+ALAN-3 | İKTİSAT yükseköğretim O kurumlarının (| İktisat 9 KPSS P14
+bölümünden mezun olmak
+> P En az dört yıllık lisans eğitimi veren
+ALAN-4 ENDÜSTRİ ... | yükseköğretim (kurumlarının ( Endüstri KPSSP
+MÜHENDİSLİĞİ! | Mühendisliği veya İstatistik bölümünden | 13 KPSS P2
+İSTATİSTİK mezun olmak
+*Yukarıda yer verilen fakülte veya bölümlere denkliği Yükseköğretim Kurulu (YÖK) tarafından kabul edilen yurt içindeki
+veya yurt dışındaki öğretim kurumlarından mezun olan adayların başvuruları da kabul edilecektir.
+
