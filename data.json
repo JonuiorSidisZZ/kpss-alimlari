@@ -1,8 +1,8 @@
 {
- "guncelleme": "2026-12-29 03:14",
+ "guncelleme": "2026-12-29 10:12",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-29 03:13",
+  "tarih": "2026-12-29 10:11",
   "ulasildi": true,
   "yeni": 2,
   "kaynaklar": {
@@ -29,13 +29,13 @@
   "memSonDogrudanHata": "robots.txt HTTP 403",
   "not": "memurlar.net robots.txt HTTP 403",
   "yeniIdler": [
-   "rg-20261229-4-1"
+   "ilg-2342034"
   ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "İŞKUR": {
@@ -93,12 +93,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -118,8 +118,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -132,8 +132,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -158,8 +158,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -184,22 +184,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-29T03:14+03:00",
-    "basari": "2026-12-29T03:14+03:00",
+    "deneme": "2026-12-29T10:12+03:00",
+    "basari": "2026-12-29T10:12+03:00",
     "ok": true
    }
   },
@@ -226,11 +226,11 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-28T17:55:58+03:00",
-   "ilan.gov.tr": "2026-12-29T03:13+03:00",
-   "Resmî Gazete": "2026-12-29T03:14+03:00"
+   "ilan.gov.tr": "2026-12-29T10:11+03:00",
+   "Resmî Gazete": "2026-12-29T10:12+03:00"
   },
   "ocrSayfa": 0,
-  "duyuru": 2,
+  "duyuru": 0,
   "sonYeni": "2026-12-29",
   "hata": 1
  },
@@ -6901,6 +6901,57 @@
    "k2Ad": "ilan.gov.tr"
   },
   {
+   "id": "ilg-2342034",
+   "kurum": "Recep Tayyip Erdoğan Üniversitesi",
+   "unvan": "Sözleşmeli personel",
+   "kisi": null,
+   "tur": "Sözleşmeli (4/B)",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 70
+    }
+   ],
+   "puan": "Puan türü: P3; en az 70 puan.",
+   "bas": "2026-12-29",
+   "bit": "2027-01-12",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sınavsız",
+   "sartlar": [
+    "Yerleştirmeye hak kazanan adaylar için çalıştırılacağı birime göre “güvenlik soruşturması ve arşiv araştırması” ya da “arşiv araştırması” yaptırılacak olup sonucun olumlu olması halinde adaylarla sözleşme yapılacaktır.",
+    "5- “7315 sayılı Güvenlik Soruşturması ve Arşiv Araştırması Kanunu” ile “Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik” uyarınca yaptırılacak “güvenlik soruşturması ve arşiv araştırması” ya da…",
+    "1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun…",
+    "2-2026 yılı KPSSP3 puan türünden en az 70 puan almış olmak."
+   ],
+   "pl": "kk",
+   "sv": "Sınavsız",
+   "kosul": {
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "Kamu Yönetimi",
+     "Siyaset Bilimi",
+     "Uluslararası İlişkiler",
+     "Maliye",
+     "Muhasebe ve Vergi Uygulamaları"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "1-Yükseköğretim Kurumlarının İşletme, İktisat, Maliye, İşletme-Maliye, İşletme ve Maliye, Maliye-Muhasebe, Kamu Yönetimi, Siyaset Bilimi ve Kamu Yönetimi, Uluslararası İlişkiler lisans programlarının birinden mezun olmak."
+    }
+   },
+   "il": "Rize",
+   "kaynak": "https://www.ilan.gov.tr/ilan/2342034/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-recep tayyip erdogan universitesi rektorlugunden-sozlesmeli-personel-alim-ilani",
+   "kAd": "ilan.gov.tr",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
+  },
+  {
    "id": "m87174",
    "kurum": "İstanbul Zeytinburnu Belediyesi",
    "unvan": "Zabıta Memuru",
@@ -7930,7 +7981,9 @@
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261229-4-1.pdf",
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
-   "oto": true
+   "oto": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2342071/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-milli-saraylar-idaresi-baskanligi-uzman-yardimcisi-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87353",
