@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-31 00:48",
+ "guncelleme": "2026-12-31 01:55",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-31 00:45",
+  "tarih": "2026-12-31 01:55",
   "ulasildi": true,
-  "yeni": 3,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
-   "ilan.gov.tr": false,
+   "ilan.gov.tr": true,
    "Resmî Gazete": true,
    "ÖSYM": false,
    "İŞKUR": true,
@@ -19,20 +19,13 @@
    "Çukurova Üniversitesi": true,
    "Adana Büyükşehir Belediyesi": true
   },
-  "baglanti": 50,
-  "yeniIdler": [
-   "m87468",
-   "m87470"
-  ],
-  "kontrol": 30,
-  "degisen": 0,
-  "tamOkunan": 3,
   "memSonBasari": {
    "zaman": "2026-12-31T00:46+03:00",
    "ortam": "GitHub Actions",
    "baglanti": 50,
    "alinan": 3
   },
+  "yeniIdler": [],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
@@ -223,7 +216,7 @@
   "sonErisim": {
    "memurlar.net": "2026-12-31",
    "Resmî Gazete": "2026-12-31",
-   "ilan.gov.tr": "2026-12-30",
+   "ilan.gov.tr": "2026-12-31",
    "ÖSYM": "2026-12-29",
    "İŞKUR": "2026-12-31",
    "Adalet Bakanlığı PGM": "2026-12-31",
@@ -235,13 +228,13 @@
   },
   "basariSaatleri": {
    "memurlar.net": "2026-12-31T00:46+03:00",
-   "ilan.gov.tr": "2026-12-30T12:50+03:00",
+   "ilan.gov.tr": "2026-12-31T01:55+03:00",
    "Resmî Gazete": "2026-12-31T00:47+03:00"
   },
-  "ocrSayfa": 5,
+  "ocrSayfa": 0,
   "duyuru": 0,
   "sonYeni": "2026-12-31",
-  "hata": 6
+  "hata": 0
  },
  "bolumler": [
   {
@@ -7219,7 +7212,9 @@
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true,
    "ver": 5,
-   "ocr": true
+   "ocr": true,
+   "kaynak2": "https://www.ilan.gov.tr/ilan/2344810/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-malatya-turgut-ozal-universitesi-rektorlugu-sozlesmeli-personel-alim-ilani",
+   "k2Ad": "ilan.gov.tr"
   },
   {
    "id": "m87159",
