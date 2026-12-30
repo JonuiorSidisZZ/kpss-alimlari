@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-30 12:52",
+ "guncelleme": "2026-12-31 00:48",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-30 12:48",
+  "tarih": "2026-12-31 00:45",
   "ulasildi": true,
-  "yeni": 5,
+  "yeni": 3,
   "kaynaklar": {
    "memurlar.net": true,
-   "ilan.gov.tr": true,
+   "ilan.gov.tr": false,
    "Resmî Gazete": true,
    "ÖSYM": false,
    "İŞKUR": true,
@@ -20,22 +20,23 @@
    "Adana Büyükşehir Belediyesi": true
   },
   "baglanti": 50,
+  "yeniIdler": [
+   "m87468",
+   "m87470"
+  ],
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 3,
   "memSonBasari": {
-   "zaman": "2026-12-30T12:50+03:00",
+   "zaman": "2026-12-31T00:46+03:00",
    "ortam": "GitHub Actions",
    "baglanti": 50,
-   "alinan": 0
+   "alinan": 3
   },
-  "yeniIdler": [
-   "ilg-2343881"
-  ],
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
     "basari": "2026-12-29T10:12+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -48,7 +49,7 @@
      },
      "Ankara": {
       "kod": "ankara",
-      "adet": 11
+      "adet": 10
      },
      "Antalya": {
       "kod": "antalya",
@@ -95,12 +96,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -120,8 +121,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -134,8 +135,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -166,8 +167,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -192,22 +193,22 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-30T12:51+03:00",
-    "basari": "2026-12-30T12:51+03:00",
+    "deneme": "2026-12-31T00:47+03:00",
+    "basari": "2026-12-31T00:47+03:00",
     "ok": true
    }
   },
@@ -220,27 +221,27 @@
    "Adana Büyükşehir Belediyesi": "https://www.adana.bel.tr/tr/duyuru"
   },
   "sonErisim": {
-   "memurlar.net": "2026-12-30",
-   "Resmî Gazete": "2026-12-30",
+   "memurlar.net": "2026-12-31",
+   "Resmî Gazete": "2026-12-31",
    "ilan.gov.tr": "2026-12-30",
    "ÖSYM": "2026-12-29",
-   "İŞKUR": "2026-12-30",
-   "Adalet Bakanlığı PGM": "2026-12-30",
-   "Ceza ve Tevkifevleri": "2026-12-30",
-   "Sağlık Bakanlığı YHGM": "2026-12-30",
-   "Strateji ve Bütçe Başkanlığı": "2026-12-30",
-   "Çukurova Üniversitesi": "2026-12-30",
-   "Adana Büyükşehir Belediyesi": "2026-12-30"
+   "İŞKUR": "2026-12-31",
+   "Adalet Bakanlığı PGM": "2026-12-31",
+   "Ceza ve Tevkifevleri": "2026-12-31",
+   "Sağlık Bakanlığı YHGM": "2026-12-31",
+   "Strateji ve Bütçe Başkanlığı": "2026-12-31",
+   "Çukurova Üniversitesi": "2026-12-31",
+   "Adana Büyükşehir Belediyesi": "2026-12-31"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-30T12:50+03:00",
+   "memurlar.net": "2026-12-31T00:46+03:00",
    "ilan.gov.tr": "2026-12-30T12:50+03:00",
-   "Resmî Gazete": "2026-12-30T12:51+03:00"
+   "Resmî Gazete": "2026-12-31T00:47+03:00"
   },
-  "ocrSayfa": 0,
+  "ocrSayfa": 5,
   "duyuru": 0,
-  "sonYeni": "2026-12-30",
-  "hata": 3
+  "sonYeni": "2026-12-31",
+  "hata": 6
  },
  "bolumler": [
   {
@@ -625,55 +626,6 @@
   }
  ],
  "ilanlar": [
-  {
-   "id": "tob128",
-   "kurum": "Tarım ve Orman Bakanlığı",
-   "unvan": "Sözleşmeli personel – taşra teşkilatı, 58 il",
-   "kisi": 128,
-   "tur": "Sözleşmeli (4/B)",
-   "req": [
-    {
-     "o": "Lisans",
-     "pt": [
-      "P3"
-     ],
-     "min": 50
-    },
-    {
-     "o": "Önlisans",
-     "pt": [
-      "P93"
-     ],
-     "min": 50
-    },
-    {
-     "o": "Lise",
-     "pt": [
-      "P94"
-     ],
-     "min": 50
-    }
-   ],
-   "puan": "2026 KPSS (B): lisans P3, önlisans P93, ortaöğretim P94; en az 50.",
-   "bas": "2026-12-14",
-   "bit": "2026-12-20 23:59",
-   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
-   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
-   "kaynak": "https://sanayigazetesi.com.tr/ekonomi/tarim-ve-orman-bakanligi-128-personel-alimi-2026-kpss-kac-puanla-hangi-kadrolara-alim-yapilacak-273224",
-   "kAd": "Sanayi Gazetesi",
-   "sinav": "Mülakat yok; KPSS puan sıralamasıyla yerleştirme.",
-   "sartlar": [
-    "Unvanlar: veteriner hekim 46, ziraat mühendisi 18, büro personeli 14, harita mühendisi 10, gıda mühendisi 8, avukat 8, koruma ve güvenlik 6, şoför 5, aşçı 3, temizlik 3, su ürünleri mühendisi 2, biyolog 2, kimyager 2, balıkçılık teknolojisi mühendisi 1.",
-    "65 yaşını dolduranlar ve SGK'dan emeklilik ya da yaşlılık aylığı alanlar atanamaz.",
-    "Güvenlik soruşturması ve arşiv araştırması olumlu olmalı.",
-    "Mavi Kart sahipleri, KKTC ve yabancı uyruklular başvuramaz."
-   ],
-   "not": "",
-   "pl": "kk",
-   "sv": "Sınavsız",
-   "kosul": {},
-   "il": ""
-  },
   {
    "id": "m87027",
    "kurum": "İçişleri Bakanlığı",
@@ -5468,6 +5420,49 @@
      "bolum": "İktisadi ve idari bilimler, siyasal bilgiler, iktisat, işletme, hukuk fakültelerinden veya bunlara denkliği yetkili makamlarca kabul edilmiş yurt içi ve yurt dışındaki en az lisans düzeyindeki öğretim kurumlarından mezun olmak,"
     }
    }
+  },
+  {
+   "id": "m87468",
+   "kurum": "TCDD Taşımacılık AŞ",
+   "unvan": "Makinist İşçi",
+   "kisi": 171,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Önlisans",
+     "pt": [
+      "*"
+     ],
+     "min": null
+    }
+   ],
+   "puan": "Puan türü ilan metninde; taban puan ilan metninde.",
+   "bas": "2026-12-31",
+   "bit": "2027-01-04",
+   "yer": "e-Devlet üzerinden",
+   "basvuru": "https://www.turkiye.gov.tr",
+   "sinav": "Sözlü sınav",
+   "sartlar": [
+    "Şartlar için ilan metnini oku."
+   ],
+   "pl": "edevlet",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "bolum": [
+     "Lojistik"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "bolum": "1 Makinist İşçi Tren Makini YÜK DAİRESİ Kapıkule Lojistik Müdürlüğü EDİRNE Önlisans 10"
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.memurlar.net/ilan/87468/tcdd-tasimacilik-as-171-makinist-isci-alim-ilani.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5,
+   "ocr": true
   },
   {
    "id": "m87272",
@@ -11092,6 +11087,60 @@
    "ocr": true,
    "kaynak2": "https://www.ilan.gov.tr/ilan/2341540/kamu-akademik-personel-kamu-personel-alim-ve-sinavlari-mucur-belediye-baskanligi-memur-alim-duyurusu",
    "k2Ad": "ilan.gov.tr"
+  },
+  {
+   "id": "m87470",
+   "kurum": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 5 Uzman Yardımcısı Alım İlan",
+   "unvan": "Ayrıntılar ilan metninde",
+   "kisi": null,
+   "tur": "Uzman / müfettiş yardımcısı",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3",
+      "P12"
+     ],
+     "min": 75
+    }
+   ],
+   "puan": "Puan türü: P3, P12; en az 75 puan.",
+   "bas": "2027-01-04",
+   "bit": "2027-02-19 23:59",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Giriş sınavı 18/03/2027 - 19/03/2027 tarihleri arasında TİKA Başkanlığı Gazi Mustafa Kemal Bulvarı No: 140 Çankaya/ANKARA adresinde yapılacaktır.",
+   "sartlar": [
+    "2) En az dört yıllık lisans eğitimi veren yükseköğretim kurumlarının yukarıda belirtilen fakülte veya bölümlerinden ya da bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilen yurt içindeki ve yurt dışındaki…",
+    "3) Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (1 Ocak 1992 tarihinde ve bu tarihten sonra doğmuş olanlar),",
+    "a) Birinci grupta yer alanlar için KPSS P12, P13, P14, P15, P16, P17, P18, P19, P20, P21, P22, P23, P24, P25, P26, P27, P28, P29, P30, P31, P32, P33, P34, P35, P36, P37, P39, P40, P41, P42 puan türlerinden birinden en…",
+    "b) İkinci grupta yer alanlar için KPSS P3 puan türünden en az 75 puan almış olmak,",
+    "c) Üçüncü grupta yer alanlar için KPSS P3 puan türünden en az 75 puan almış olmak,"
+   ],
+   "pl": "kk",
+   "sv": "Sözlü sınav",
+   "kosul": {
+    "dogumSonra": "1992-01-01",
+    "bolum": [
+     "İktisat",
+     "İşletme",
+     "#iibf",
+     "Elektrik-Elektronik Mühendisliği",
+     "#muh",
+     "Makine Mühendisliği"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "3) Giriş sınavının yapıldığı yılın ocak ayının birinci günü itibarıyla otuz beş yaşını doldurmamış olmak (1 Ocak 1992 tarihinde ve bu tarihten sonra doğmuş olanlar),",
+     "bolum": "grup (3 kişi) siyasal bilgiler, iktisat, işletme, iktisadi ve idari bilimler fakülteleri mezunları"
+    }
+   },
+   "il": "",
+   "kaynak": "https://www.memurlar.net/ilan/87470/turk-isbirligi-ve-koordinasyon-ajansi-baskanligi-5-uzman-yardimcisi-alim-ilan.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
   },
   {
    "id": "m87271",
