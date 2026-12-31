@@ -1,13 +1,13 @@
 {
- "guncelleme": "2026-12-31 06:20",
+ "guncelleme": "2026-12-31 14:05",
  "plan": "Kaynağa göre 20 dakika veya 3 saat arayla",
  "durum": {
-  "tarih": "2026-12-31 06:15",
+  "tarih": "2026-12-31 13:58",
   "ulasildi": true,
-  "yeni": 5,
+  "yeni": 1,
   "kaynaklar": {
    "memurlar.net": true,
-   "ilan.gov.tr": true,
+   "ilan.gov.tr": false,
    "Resmî Gazete": true,
    "ÖSYM": false,
    "İŞKUR": true,
@@ -17,20 +17,17 @@
    "Sağlık Bakanlığı YHGM": true,
    "Strateji ve Bütçe Başkanlığı": true,
    "Çukurova Üniversitesi": true,
-   "Adana Büyükşehir Belediyesi": false
+   "Adana Büyükşehir Belediyesi": true
   },
   "baglanti": 50,
   "yeniIdler": [
-   "m87532",
-   "rg-20261231-4-49",
-   "rg-20261231-4-1",
-   "rg-20261231-4-2"
+   "m87559"
   ],
   "kontrol": 30,
   "degisen": 0,
   "tamOkunan": 3,
   "memSonBasari": {
-   "zaman": "2026-12-31T06:16+03:00",
+   "zaman": "2026-12-31T13:59+03:00",
    "ortam": "GitHub Actions",
    "baglanti": 50,
    "alinan": 1
@@ -38,7 +35,7 @@
   "portallar": {
    "ÖSYM": {
     "adet": 0,
-    "deneme": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
     "basari": "2026-12-29T10:12+03:00",
     "ok": false,
     "hata": "Tercih tarihleri belirsiz"
@@ -98,12 +95,12 @@
       "adet": 1
      }
     },
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Kariyer Kapısı": {
-    "deneme": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
     "ok": false,
     "hata": "ConnectTimeout"
    },
@@ -123,8 +120,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Ceza ve Tevkifevleri": {
@@ -137,8 +134,8 @@
      }
     ],
     "incelenen": 6,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Sağlık Bakanlığı YHGM": {
@@ -169,8 +166,8 @@
      }
     ],
     "incelenen": 15,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Strateji ve Bütçe Başkanlığı": {
@@ -195,24 +192,23 @@
      }
     ],
     "incelenen": 10,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Çukurova Üniversitesi": {
     "duyurular": [],
     "incelenen": 15,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T06:20+03:00",
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
     "ok": true
    },
    "Adana Büyükşehir Belediyesi": {
     "duyurular": [],
     "incelenen": 5,
-    "deneme": "2026-12-31T06:20+03:00",
-    "basari": "2026-12-31T00:47+03:00",
-    "ok": false,
-    "hata": "ReadTimeout"
+    "deneme": "2026-12-31T14:04+03:00",
+    "basari": "2026-12-31T14:04+03:00",
+    "ok": true
    }
   },
   "panolar": {
@@ -237,12 +233,12 @@
    "Adana Büyükşehir Belediyesi": "2026-12-31"
   },
   "basariSaatleri": {
-   "memurlar.net": "2026-12-31T06:16+03:00",
+   "memurlar.net": "2026-12-31T13:59+03:00",
    "ilan.gov.tr": "2026-12-31T06:17+03:00",
-   "Resmî Gazete": "2026-12-31T06:20+03:00"
+   "Resmî Gazete": "2026-12-31T14:04+03:00"
   },
-  "ocrSayfa": 1,
-  "duyuru": 1,
+  "ocrSayfa": 0,
+  "duyuru": 0,
   "sonYeni": "2026-12-31",
   "hata": 3
  },
@@ -7540,6 +7536,71 @@
    "kAd": "Resmî Gazete",
    "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
    "oto": true
+  },
+  {
+   "id": "m87559",
+   "kurum": "Emniyet",
+   "unvan": "Kadrolu personel",
+   "kisi": 38,
+   "tur": "Kadrolu memur",
+   "req": [
+    {
+     "o": "Lisans",
+     "pt": [
+      "P3"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Önlisans",
+     "pt": [
+      "P93"
+     ],
+     "min": 60
+    },
+    {
+     "o": "Lise",
+     "pt": [
+      "P94"
+     ],
+     "min": 60
+    }
+   ],
+   "puan": "Puan türü: P3, P93, P94; en az 60 puan.",
+   "bas": "2026-12-31",
+   "bit": "2027-01-17",
+   "yer": "Kariyer Kapısı (e-Devlet ile giriş)",
+   "basvuru": "https://kariyerkapisi.gov.tr/isealim",
+   "sinav": "Sözlü + uygulamalı",
+   "sartlar": [
+    "Elektrik teknisyeni kadrosu için 2026 KPSS-P94 puan türünden en az 60 puan şartı aranıyor.",
+    "Avukat kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan isteniyor.",
+    "Psikolog kadrosu için 2026 KPSS-P3 puan türünden en az 70 puan ve psikoloji lisans mezuniyeti şartı aranıyor.",
+    "Adayların en az 60 KPSS-P3 puanı olması ve ilgili dilin mütercim-tercümanlık veya çeviribilim bölümünden mezun olması gerekiyor.",
+    "Teknisyen için KPSS-P94'ten en az 60 puan, meslek lisesi Elektrik-Elektronik Teknolojisi alanı mezuniyeti, EKAT, yüksekte çalışma ve iş güvenliği sertifikaları isteniyor."
+   ],
+   "pl": "kk",
+   "sv": "Sözlü + uygulamalı",
+   "kosul": {
+    "yasMax": 36,
+    "bolum": [
+     "Elektronik Teknolojisi",
+     "Hukuk",
+     "Psikoloji",
+     "Mütercim-Tercümanlık"
+    ],
+    "bolumKismi": true,
+    "kanit": {
+     "yas": "Adayların elektrik alanında en az 2 yıl sigortalı çalışmış olması ve 36 yaşından gün almamış olması gerekiyor.",
+     "bolum": "Adayların meslek liselerinin Elektrik-Elektronik Teknolojisi alanı Elektrik Tesisatları ve Pano Montörlüğü dalından mezun olması gerekiyor."
+    }
+   },
+   "il": "Çeşitli iller",
+   "kaynak": "https://www.memurlar.net/ilan/87559/emniyet-38-kadrolu-personel-alacak-avukat-psikolog-teknisyen.html",
+   "kAd": "memurlar.net",
+   "not": "Bu ilan otomatik toplandı; puan, tarih ve şartları resmî ilan metninden kontrol et.",
+   "oto": true,
+   "ver": 5
   },
   {
    "id": "gib40",
